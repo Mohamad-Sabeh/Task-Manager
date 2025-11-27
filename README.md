@@ -1,5 +1,3 @@
-Here is a cleaner, clearer version of your features list:
-
 ```markdown
 ### Features
 
