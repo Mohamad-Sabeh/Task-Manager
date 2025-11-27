@@ -1,20 +1,13 @@
-```markdown
-### Features
+Features:
 
-1. **Navigation**
-   - A header with three tabs: **Home**, **Tasks**, and **Settings**.
-   - Each tab displays its corresponding section while hiding the others.
+1. Navigation:
+   The header contains three tabs (Home, Tasks, Settings). Clicking a tab shows its section and hides the others.
 
-2. **Home Page**
-   - A welcoming UI with introductory text.
-   - A **Get Started** button that navigates directly to the Tasks page.
+2. Home page:
+   Includes a welcoming interface and a "Get Started" button that takes the user to the Tasks page.
 
-3. **Tasks Page**
-   - A form with an input field and an Add button.
-   - Tasks are added dynamically and stored with: **id**, **text**, and **done** status.
-   - Completed tasks are visually marked with a strikethrough.
+3. Tasks page:
+   Contains a form with an input and an Add button. Tasks are added dynamically and each task contains an id, text, and a done status. Completed tasks show a strikethrough effect.
 
-4. **Settings Page**
-   - Input fields for updating profile information (Name, Email).
-   - Displays a profile summary showing the latest saved name, email, and the total number of completed tasks.
-```
+4. Settings section:
+   Contains input fields for updating profile information (name and email). Displays a user card showing the updated name, email, and the number of completed tasks.
